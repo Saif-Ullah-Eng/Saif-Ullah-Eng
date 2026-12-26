@@ -132,29 +132,6 @@ class SaifUllah:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saif-Ullah-Eng&theme=github-dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
-
-## 🏆 Achievements & Highlights
-
-- 🥇 **Top 5%** in Django REST Framework contributions (2024)
-- 📝 **Technical Writer:** 12+ articles on Django optimization & ML deployment
-- 🎤 **Speaker:** "Deploying CV Models at Scale" — PyCon Regional 2024
-- 🔬 **Research:** Published on "Lightweight PPG Extraction" (arXiv:2401.xxxxx)
-
----
-
-## 📈 Current Focus
-
-```mermaid
-pie title Learning & Building (2024)
-    "Kubernetes & K8s Operators" : 35
-    "GraphQL Federation" : 25
-    "Rust for Python Extensions" : 20
-    "MLOps: MLflow + Kubeflow" : 20
-```
-
----
-
 ## 🤝 Let's Collaborate
 
 I'm open to:
