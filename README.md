@@ -128,14 +128,8 @@ class SaifUllah:
 
 ## 📊 GitHub Analytics
 
-
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saif-Ullah-Eng&theme=github-dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saif-Ullah-Eng&theme=github-dark&hide_border=true" alt="Activity Graph" />
 </p>
 
 ---
